@@ -721,6 +721,18 @@ void main() {
     dispatchEvent(new CustomEvent("themechange", { detail: next }));
   });
 
+  /* ---------- contact form: sent-state + submitting feedback ---------- */
+  const cfSent = $("#cfSent");
+  if (cfSent && new URLSearchParams(location.search).get("sent") === "1") {
+    cfSent.hidden = false;
+    history.replaceState(null, "", location.pathname + "#contact");
+  }
+  const contactForm = $(".contact-form");
+  contactForm?.addEventListener("submit", () => {
+    const btn = contactForm.querySelector(".cf-submit");
+    if (btn) { btn.disabled = true; btn.textContent = "Sending…"; }
+  });
+
   /* ---------- scroll progress (red string under the header) ---------- */
   const prog = $("#scrollProgress");
   if (prog) {

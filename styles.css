@@ -357,6 +357,21 @@ h2 em{color:var(--red);font-style:italic}
 .foot-mono{font-family:"Space Mono";font-size:11px;color:var(--muted)}
 .foot-mono a{color:var(--red);font-weight:700;text-decoration:none}
 .profile-row{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 14px}
+.contact-form{margin-top:20px;max-width:560px}
+.contact-form .hp{position:absolute;left:-9999px;top:-9999px;opacity:0}
+.cf-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cf-field{margin-bottom:12px}
+.contact-form label{display:block;font-family:"Space Mono",monospace;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+.contact-form input,.contact-form textarea{width:100%;background:var(--paper);border:2px solid var(--ink);border-radius:6px;padding:11px 13px;font-family:Inter,system-ui,sans-serif;font-size:14px;color:var(--ink);transition:border-color .2s,box-shadow .2s}
+.contact-form textarea{resize:vertical;min-height:96px}
+.contact-form ::placeholder{color:var(--muted);opacity:.75}
+.contact-form input:focus,.contact-form textarea:focus{outline:none;border-color:var(--red);box-shadow:3px 3px 0 rgba(181,52,42,.25)}
+.cf-submit{font-family:"Space Mono",monospace;font-weight:700;font-size:13px;background:var(--red);color:#FFF3D6;border:2px solid var(--ink);border-radius:6px;padding:12px 20px;cursor:pointer;box-shadow:4px 4px 0 rgba(28,23,16,.18);transition:transform .2s,box-shadow .2s}
+.cf-submit:hover{transform:translateY(-2px);box-shadow:5px 6px 0 rgba(28,23,16,.22)}
+.cf-submit:active{transform:scale(.98)}
+.cf-submit:disabled{opacity:.65;cursor:wait}
+.cf-sent{font-family:"Space Mono",monospace;font-size:12.5px;font-weight:700;color:var(--green);margin-bottom:12px}
+@media(max-width:560px){.cf-row{grid-template-columns:1fr}}
 .profile-btn{display:inline-flex;align-items:center;gap:10px;background:var(--paper);border:2.5px solid var(--ink);border-radius:999px;padding:7px 16px 7px 7px;text-decoration:none;color:var(--ink);box-shadow:3px 3px 0 rgba(28,23,16,.18);transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s}
 .profile-btn:nth-child(odd){transform:rotate(-1deg)}
 .profile-btn:nth-child(even){transform:rotate(.8deg)}
