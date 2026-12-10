@@ -185,6 +185,8 @@ html[data-theme="dark"] .board-mobile-card.dark.active{background:#171310}
 .cert-card:nth-child(1){transform:rotate(-.8deg)}.cert-card:nth-child(2){transform:rotate(.8deg)}
 .cert-card .seal{flex:none;width:52px;height:52px;border-radius:50%;background:var(--blue);color:#FFF3D6;display:grid;place-items:center;font-family:"Space Mono";font-weight:700;font-size:16px;border:2px solid var(--ink);box-shadow:inset 0 0 0 3px var(--paper)}
 .cert-card .seal.blue{background:#7A4A21}
+.cert-card .seal-ms{background:var(--paper)}
+.cert-card .seal-centri{background:#7A4A21;font-size:9.5px;letter-spacing:.06em;line-height:1.2;text-align:center;padding:0 4px}
 .cert-card b{font-family:Fraunces,serif;font-size:19px;display:block;line-height:1.25}
 .cert-card span{display:block;font-size:12.5px;color:var(--muted);margin-top:4px;line-height:1.5}
 .cert-card a{color:var(--red);font-weight:700;font-size:13px;text-decoration:none}

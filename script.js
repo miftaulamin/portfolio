@@ -22,9 +22,9 @@
 
   /* ---------- hero evidence board ---------- */
   const BOARD = {
-    hackerone: ["HACKERONE BUG HUNT 2026 - Finalist", "Placed as a finalist in HackerOne's live bug hunt, competing against a field of security researchers - real programs, real reports, real triage."],
+    ruet: ["RUET CSE FEST 2K27 - Capture The Flag Finalist", "Finalist in the RUET CSE Fest 2K27 Capture The Flag competition."],
     technonext: ["TECHNONEXT CYBER INVASION ’25 - Finalist", "Finalist at the TechnoNext Cyber Invasion 2025 national cybersecurity competition."],
-    bsc: ["B.SC. CSE - IIUC (2025–2029)", "Undergraduate computer science student at International Islamic University of Chittagong, based in Chattogram."],
+    hackerone: ["HACKERONE BUG HUNT 2026 - Finalist", "Placed as a finalist in HackerOne's live bug hunt, competing against security researchers - real programs, real reports, real triage."],
     labs: ["HANDS-ON LABS - where the skills were built", "Practical, repeated practice: OWASP Juice Shop web exploitation, HackTheBox and TryHackMe environments, VulnHub machines and Metasploitable 2."],
   };
   $$("#boardSvg .node, .board-mobile-card").forEach((node) => {
