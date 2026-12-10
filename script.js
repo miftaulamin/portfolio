@@ -27,10 +27,14 @@
     bsc: ["B.SC. CSE - IIUC (2025–2029)", "Undergraduate computer science student at International Islamic University of Chittagong, based in Chattogram."],
     labs: ["HANDS-ON LABS - where the skills were built", "Practical, repeated practice: OWASP Juice Shop web exploitation, HackTheBox and TryHackMe environments, VulnHub machines and Metasploitable 2."],
   };
-  $$("#boardSvg .node").forEach((node) => {
+  $$("#boardSvg .node, .board-mobile-card").forEach((node) => {
     const activate = () => {
-      $$("#boardSvg .node").forEach((n) => n.classList.remove("active"));
+      $$("#boardSvg .node, .board-mobile-card").forEach((n) => {
+        n.classList.remove("active");
+        if (n.classList.contains("board-mobile-card")) n.setAttribute("aria-pressed", "false");
+      });
       node.classList.add("active");
+      if (node.classList.contains("board-mobile-card")) node.setAttribute("aria-pressed", "true");
       const d = BOARD[node.dataset.node];
       if (d) {
         $("#boardDetailTitle").textContent = d[0];
@@ -40,7 +44,9 @@
       }
     };
     node.addEventListener("click", activate);
-    node.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); activate(); } });
+    if (node.classList.contains("node")) {
+      node.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); activate(); } });
+    }
   });
 
   /* ---------- lab tabs ---------- */

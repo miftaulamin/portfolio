@@ -88,7 +88,7 @@
 
     <div class="board" id="board" aria-label="Interactive evidence board">
       <div class="board-head">
-        <span>EXHIBIT A · ACHIEVEMENTS ON THE BOARD - CLICK THE PINS</span>
+        <span>EXHIBIT A · ACHIEVEMENTS ON THE BOARD - CLICK A CARD</span>
         <span class="under">● UNDER INVESTIGATION</span>
       </div>
       <svg id="boardSvg" viewBox="0 0 1100 300" role="img" aria-label="Achievements board: HackerOne, TechnoNext, B.Sc. CSE IIUC and hands-on labs">
@@ -109,6 +109,12 @@
           <circle cx="180" cy="84" r="9"/><circle cx="437" cy="44" r="9"/><circle cx="690" cy="84" r="9"/><circle cx="949" cy="50" r="9"/>
         </g>
       </svg>
+      <div class="board-mobile" aria-label="Achievements">
+        <button type="button" class="board-mobile-card" data-node="hackerone" aria-pressed="false"><strong>HACKERONE BUG HUNT 2026</strong><span>Finalist · live bounty field</span></button>
+        <button type="button" class="board-mobile-card" data-node="technonext" aria-pressed="false"><strong>TECHNONEXT CYBER INVASION ’25</strong><span>Finalist</span></button>
+        <button type="button" class="board-mobile-card" data-node="bsc" aria-pressed="false"><strong>B.Sc. CSE - IIUC</strong><span>2025–2029 · Chattogram, Bangladesh</span></button>
+        <button type="button" class="board-mobile-card dark" data-node="labs" aria-pressed="false"><strong>HANDS-ON LABS</strong><span>Juice Shop · HTB · TryHackMe · VulnHub · Metasploitable 2</span></button>
+      </div>
       <div class="board-detail" id="boardDetail">
         <strong id="boardDetailTitle">Start with HackerOne →</strong>
         <span id="boardDetailText">Click a pinned card to walk the trail: the competitions, degree and labs behind the work above.</span>
