@@ -360,7 +360,7 @@ h2 em{color:var(--red);font-style:italic}
 .exp-card p{font-size:13.5px;color:#5A4A2E;line-height:1.6}
 .exp-card a{color:var(--red);font-weight:700;text-decoration:none}
 .exp-card.muted-card{opacity:.78}
-@media(max-width:640px){.exp-card{margin-left:30px}.exp-card:before{left:-20px}#boardSvg{display:none}.board-mobile{display:grid}}
+@media(max-width:640px){.exp-card{margin-left:30px}.exp-card:before{left:-20px}#boardSvg{display:none}.board-mobile{display:grid}.lede{display:none}.hero-cta{margin-top:18px}}
 
 /* footer */
 .foot{margin-top:56px;border-top:3px solid var(--ink);padding:28px 0 42px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
@@ -456,6 +456,7 @@ h2 em{color:var(--red);font-style:italic}
   html{scroll-padding-top:118px}
   .eyebrow{font-size:10px;letter-spacing:.14em;line-height:1.6}
   .eyebrow-extra{display:none}
+  .eyebrow-role{display:none}
   .topbar nav{gap:16px}
   .topbar nav a{font-size:12.5px}
   h1{font-size:clamp(38px,11vw,48px);margin:12px 0 14px}
