@@ -3,13 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Miftaul Amin — Cybersecurity Practitioner · Case Files</title>
+<title>Miftaul Amin - Cybersecurity Practitioner</title>
 <meta name="description" content="Evidence-board portfolio of Miftaul Amin: web/API penetration testing practice, Python security tooling, CTF and bug-bounty labs, and vulnerability reporting.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,700&family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-<link rel="icon" href="assets/profile.jpg">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
+<script>try{var t=localStorage.getItem('theme');if(!t)t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}</script>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -17,14 +20,20 @@
 <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
 <header class="topbar">
-  <a class="brand" href="#top">Miftaul Amin <span class="brand-tag">CASE FILE · OPEN</span></a>
+  <a class="brand" href="#top">Miftaul Amin</a>
   <nav aria-label="Primary">
     <a href="#lab">Evidence Lab</a>
     <a href="#arsenal">Arsenal</a>
     <a href="#experience">Experience</a>
     <a href="#contact">Contact</a>
   </nav>
-  <a class="stamp-btn" href="#lab">OPEN A CASE ↗</a>
+  <div class="topbar-actions">
+    <button class="theme-btn" id="themeToggle" type="button" aria-pressed="false" aria-label="Switch to dark theme">
+      <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+    </button>
+    <a class="stamp-btn" href="#lab">OPEN A CASE ↗</a>
+  </div>
 </header>
 
 <main id="top" class="wrap">
@@ -32,10 +41,11 @@
   <!-- HERO -->
   <section class="hero reveal">
     <div class="hero-grid">
+    <canvas class="ghost-canvas" id="ghostCanvas" aria-hidden="true"></canvas>
     <div class="hero-copy">
     <p class="eyebrow">Cybersecurity Practitioner (@blackshark) · Web / API Security · Chattogram, Bangladesh</p>
     <h1>Every system<br>leaves a <em>trail.</em></h1>
-    <p class="lede">I follow it — from recon to report. Hands-on practice in web &amp; API penetration testing, vulnerability research and Python security automation, learned through labs, CTFs and bug bounty. This portfolio is the evidence board: explore the trail, then try the lab yourself.</p>
+    <p class="lede">I follow it - from recon to report. Hands-on practice in web &amp; API penetration testing, vulnerability research and Python security automation, learned through labs, CTFs and bug bounty. This portfolio is the evidence board: explore the trail, then try the lab yourself.</p>
     <div class="hero-cta">
       <a class="btn btn-dark" href="#lab">Open the Evidence Lab ↓</a>
       <a class="btn btn-paper" href="#board">View the board ↓</a>
@@ -46,11 +56,16 @@
       <span class="tape tape-l" aria-hidden="true"></span>
       <span class="tape tape-r" aria-hidden="true"></span>
       <span class="photo-pin" aria-hidden="true"></span>
-      <span class="polaroid-fallback" aria-hidden="true">MA</span>
-      <img src="assets/profile.jpg" alt="Portrait of Miftaul Amin in a suit with arms crossed" onerror="this.classList.add('missing')">
+      <div class="profile-frame">
+        <span class="polaroid-fallback" aria-hidden="true">MA</span>
+        <img class="profile-photo" src="assets/profile.jpg" alt="Portrait of Miftaul Amin in a suit with arms crossed" onerror="this.classList.add('missing')">
+      </div>
       <p class="pinned-caption">Miftaul Amin <span>· @blackshark</span></p>
     </aside>
-    </div>    <div class="strip-divider credentials" aria-hidden="true"><span>Credentials filed</span></div>
+    </div>
+    <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>RECON → ENUMERATE → FIND → PROVE → REPORT → REMEDIATE → RETEST → RECON → ENUMERATE → FIND → PROVE → REPORT → REMEDIATE → RETEST → RECON → ENUMERATE → FIND → PROVE → REPORT → REMEDIATE → RETEST → RECON → ENUMERATE → FIND → PROVE → REPORT → REMEDIATE → RETEST →&nbsp;</span><span>RECON → ENUMERATE → FIND → PROVE → REPORT → REMEDIATE → RETEST → RECON → ENUMERATE → FIND → PROVE → REPORT → REMEDIATE → RETEST → RECON → ENUMERATE → FIND → PROVE → REPORT → REMEDIATE → RETEST → RECON → ENUMERATE → FIND → PROVE → REPORT → REMEDIATE → RETEST →&nbsp;</span></div></div>
+    <div class="strip-divider credentials" aria-hidden="true"><span>Credentials filed</span></div>
+
 
     <div class="cert-row" aria-label="Certifications">
       <div class="cert-card">
@@ -64,7 +79,7 @@
       <div class="cert-card">
         <span class="seal blue">BT</span>
         <div>
-          <b>Blue Team Junior Analyst — CENTRI Training Pathway</b>
+          <b>Blue Team Junior Analyst - CENTRI Training Pathway</b>
           <span>Passed 2026-03-31 · Certificate ID 792621070</span>
           <span class="cert-areas">OSINT · Digital Forensics · Vulnerability Management · Dark Web Operations · Threat Hunting · Network Analysis</span>
         </div>
@@ -73,7 +88,7 @@
 
     <div class="board" id="board" aria-label="Interactive evidence board">
       <div class="board-head">
-        <span>EXHIBIT A · ACHIEVEMENTS ON THE BOARD — CLICK THE PINS</span>
+        <span>EXHIBIT A · ACHIEVEMENTS ON THE BOARD - CLICK THE PINS</span>
         <span class="under">● UNDER INVESTIGATION</span>
       </div>
       <svg id="boardSvg" viewBox="0 0 1100 300" role="img" aria-label="Achievements board: HackerOne, TechnoNext, B.Sc. CSE IIUC and hands-on labs">
@@ -85,7 +100,7 @@
           <g transform="translate(322 44) rotate(2)"><rect width="232" height="112" rx="3"/><text class="nt" x="15" y="36">TECHNONEXT</text><text class="nt" x="15" y="56">CYBER INVASION ’25</text><text class="nr" x="15" y="82">Finalist</text></g>
         </g>
         <g class="node" data-node="bsc" tabindex="0" role="button" aria-label="B.Sc. CSE at IIUC">
-          <g transform="translate(582 84) rotate(-1.5)"><rect width="218" height="112" rx="3"/><text class="nt" x="15" y="40">B.Sc. CSE — IIUC</text><text class="ns" x="15" y="64">2025–2029</text><text class="nr" x="15" y="86">Chattogram, Bangladesh</text></g>
+          <g transform="translate(582 84) rotate(-1.5)"><rect width="218" height="112" rx="3"/><text class="nt" x="15" y="40">B.Sc. CSE - IIUC</text><text class="ns" x="15" y="64">2025–2029</text><text class="nr" x="15" y="86">Chattogram, Bangladesh</text></g>
         </g>
         <g class="node" data-node="labs" tabindex="0" role="button" aria-label="Hands-on labs">
           <g transform="translate(838 50) rotate(2.5)"><rect class="dark-card" width="224" height="112" rx="3"/><text class="nt light" x="15" y="38">HANDS-ON LABS</text><text class="ns light2" x="15" y="62">Juice Shop · HTB · TryHackMe</text><text class="nr light2" x="15" y="84">VulnHub · Metasploitable 2</text></g>
@@ -98,10 +113,9 @@
         <strong id="boardDetailTitle">Start with HackerOne →</strong>
         <span id="boardDetailText">Click a pinned card to walk the trail: the competitions, degree and labs behind the work above.</span>
       </div>
-      <div class="board-foot"><span>STRING THEORY: EVERY CLICK REVEALS ONE LINK</span><span>DEMO LABS ONLY — AUTHORIZED SYSTEMS</span></div>
+      <div class="board-foot"><span>STRING THEORY: EVERY CLICK REVEALS ONE LINK</span><span>DEMO LABS ONLY - AUTHORIZED SYSTEMS</span></div>
     </div>
 
-    <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>RECON → ENUMERATE → FIND → PROVE → REPORT → REMEDIATE → RETEST → RECON → ENUMERATE → FIND → PROVE → REPORT → REMEDIATE → RETEST → RECON → ENUMERATE → FIND → PROVE → REPORT → REMEDIATE → RETEST → RECON → ENUMERATE → FIND → PROVE → REPORT → REMEDIATE → RETEST →&nbsp;</span><span>RECON → ENUMERATE → FIND → PROVE → REPORT → REMEDIATE → RETEST → RECON → ENUMERATE → FIND → PROVE → REPORT → REMEDIATE → RETEST → RECON → ENUMERATE → FIND → PROVE → REPORT → REMEDIATE → RETEST → RECON → ENUMERATE → FIND → PROVE → REPORT → REMEDIATE → RETEST →&nbsp;</span></div></div>
   </section>
 
   <!-- LAB -->
@@ -110,7 +124,7 @@
     <div class="lab-head">
       <div>
         <h2>Walk the <em>string.</em></h2>
-        <p class="secsub">The original projects themselves — live embeds and real screenshots, not replicas. Load each original to capture its flag.</p>
+        <p class="secsub">The original projects themselves - live embeds and real screenshots, not replicas. Load each original to capture its flag.</p>
       </div>
       <div class="flag-meter" aria-live="polite">
         <span>FLAGS CAPTURED</span>
@@ -130,7 +144,7 @@
       <div class="lab-copy">
         <span class="orig-chip">● ORIGINAL · WINDOWS DESKTOP</span>
         <h3>SecMon</h3>
-        <p class="lab-desc">Windows security monitoring toolkit — real screens from the app.</p>
+        <p class="lab-desc">Windows security monitoring toolkit - real screens from the app.</p>
         <div class="orig-actions">
           <a class="mini-btn green" style="text-decoration:none;display:inline-block" href="https://github.com/miftaulamin/SecMon" target="_blank" rel="noreferrer" data-award="secmon">View on GitHub ↗</a>
         </div>
@@ -143,9 +157,9 @@
           <span class="orig-live-badge">ORIGINAL UI</span>
         </div>
         <div class="sm-thumbs">
-          <button class="sm-thumb sel" type="button" data-img="assets/secmon-admin.png" data-label="Admin Control Panel — monitoring settings, blacklist manager, activity log"><img src="assets/secmon-admin.png" alt="SecMon admin panel thumbnail"><span>Admin panel</span></button>
-          <button class="sm-thumb" type="button" data-img="assets/secmon-user.png" data-label="User Panel — VirusTotal file scanner"><img src="assets/secmon-user.png" alt="SecMon user panel thumbnail"><span>User panel</span></button>
-          <button class="sm-thumb" type="button" data-img="assets/secmon-login.png" data-label="Login screen — role selector + demo credentials"><img src="assets/secmon-login.png" alt="SecMon login thumbnail"><span>Login</span></button>
+          <button class="sm-thumb sel" type="button" data-img="assets/secmon-admin.png" data-label="Admin Control Panel - monitoring settings, blacklist manager, activity log"><img src="assets/secmon-admin.png" alt="SecMon admin panel thumbnail"><span>Admin panel</span></button>
+          <button class="sm-thumb" type="button" data-img="assets/secmon-user.png" data-label="User Panel - VirusTotal file scanner"><img src="assets/secmon-user.png" alt="SecMon user panel thumbnail"><span>User panel</span></button>
+          <button class="sm-thumb" type="button" data-img="assets/secmon-login.png" data-label="Login screen - role selector + demo credentials"><img src="assets/secmon-login.png" alt="SecMon login thumbnail"><span>Login</span></button>
         </div>
         <div class="orig-caption"><span>Source: screenshots captured running the original .py app</span><a href="https://github.com/miftaulamin/SecMon" target="_blank" rel="noreferrer">github.com/miftaulamin/SecMon ↗</a></div>
       </div>
@@ -156,13 +170,13 @@
       <div class="lab-copy">
         <span class="orig-chip">● ORIGINAL · LIVE WEBSITE</span>
         <h3>KeshWood</h3>
-        <p class="lab-desc">Live haircare storefront — built at Scope Bangladesh.</p>
+        <p class="lab-desc">Live haircare storefront - built at Scope Bangladesh.</p>
         <div class="orig-actions">
           <button class="mini-btn green" type="button" data-load-original>▶ Load live store</button>
           <a class="orig-link" href="https://keshwood.com" target="_blank" rel="noreferrer">Open keshwood.com ↗</a>
         </div>
         <div class="lab-chips"><span>React + Vite</span><span>Cloudflare Worker</span><span>Neon Postgres</span></div>
-        <div class="verdict" data-orig-verdict>Real screenshot — load the live store.</div>
+        <div class="verdict" data-orig-verdict>Real screenshot - load the live store.</div>
       </div>
       <div class="lab-box orig-box">
         <div class="orig-frame">
@@ -180,15 +194,15 @@
       <div class="lab-copy">
         <span class="orig-chip">● ORIGINAL · LIVE APP</span>
         <h3>Sustota</h3>
-        <p class="lab-desc">Bengali family health companion — live production app.</p>
+        <p class="lab-desc">Bengali family health companion - live production app.</p>
         <div class="orig-actions">
           <button class="mini-btn green" type="button" data-load-original>▶ Load live app</button>
           <a class="orig-link" href="https://sustota.keshwood.workers.dev" target="_blank" rel="noreferrer">Open live app ↗</a>
           <a class="orig-link" href="https://github.com/miftaulamin/sustota" target="_blank" rel="noreferrer">GitHub ↗</a>
         </div>
-        <p class="lab-note" style="margin-top:14px">Inside: tap ডেমো ডাটা দিয়ে দেখুন — no account needed.</p>
+        <p class="lab-note" style="margin-top:14px">Inside: tap ডেমো ডাটা দিয়ে দেখুন - no account needed.</p>
         <div class="lab-chips"><span>React</span><span>Hono + D1</span><span>Voice input</span></div>
-        <div class="verdict" data-orig-verdict>Real screenshot — load the live app.</div>
+        <div class="verdict" data-orig-verdict>Real screenshot - load the live app.</div>
       </div>
       <div class="lab-box orig-box">
         <div class="orig-frame">
@@ -207,7 +221,6 @@
   <section id="arsenal" class="sec reveal">
     <p class="seclabel">02 · Arsenal</p>
     <h2>The tools on the wall.</h2>
-    <p class="secsub">The penetration-testing toolkit I practice with daily — and the Python automation I build to make reporting faster.</p>
     <div class="filters" id="arsenalFilters">
       <button class="f on" data-filter="all" type="button">All tools</button>
       <button class="f" data-filter="recon" type="button">Recon &amp; Scan</button>
@@ -236,39 +249,39 @@
   <section id="experience" class="sec reveal">
     <p class="seclabel">03 · Service record</p>
     <h2>Where I've <em>worked.</em></h2>
-    <p class="secsub">My experience timeline, as listed on LinkedIn — security roles first, earlier work last.</p>
+    <p class="secsub">My experience timeline, as listed on LinkedIn - security roles first, earlier work last.</p>
 
     <div class="timeline">
       <article class="exp-card">
-        <div class="exp-head"><span class="exp-date">SEP 2026 — PRESENT</span><span class="stamp">CURRENT</span></div>
+        <div class="exp-head"><span class="exp-date">SEP 2026 - PRESENT</span><span class="stamp">CURRENT</span></div>
         <h3>Training Assistant</h3>
         <p class="exp-org">SecurityMindPro · Remote</p>
         <p>Supporting students through cybersecurity coursework, troubleshooting lab environments, and occasionally leading live support sessions to reinforce learning.</p>
       </article>
 
       <article class="exp-card">
-        <div class="exp-head"><span class="exp-date">AUG 2026 — PRESENT</span><span class="stamp">CURRENT</span></div>
+        <div class="exp-head"><span class="exp-date">AUG 2026 - PRESENT</span><span class="stamp">CURRENT</span></div>
         <h3>Co-Founder</h3>
         <p class="exp-org">Scope Bangladesh · Chattogram · Hybrid</p>
-        <p>Co-founded a three-person software studio delivering websites, e-commerce stores and custom business systems. I run the security practice — web/API penetration testing and hardening guidance for client sites — and translate findings into remediation steps non-technical clients can action. <a href="https://scopebd.tech/" target="_blank" rel="noreferrer">scopebd.tech ↗</a></p>
+        <p>Co-founded a three-person software studio delivering websites, e-commerce stores and custom business systems. I run the security practice - web/API penetration testing and hardening guidance for client sites - and translate findings into remediation steps non-technical clients can action. <a href="https://scopebd.tech/" target="_blank" rel="noreferrer">scopebd.tech ↗</a></p>
       </article>
 
       <article class="exp-card">
-        <div class="exp-head"><span class="exp-date">APR 2026 — PRESENT</span><span class="stamp">CURRENT</span></div>
+        <div class="exp-head"><span class="exp-date">APR 2026 - PRESENT</span><span class="stamp">CURRENT</span></div>
         <h3>Assistant IT Secretary</h3>
         <p class="exp-org">IIUC Cyber Security Club · Chattogram</p>
-        <p>Helping run the club’s technical programme — workshops, CTF sessions and event logistics for a community of cybersecurity students.</p>
+        <p>Helping run the club’s technical programme - workshops, CTF sessions and event logistics for a community of cybersecurity students.</p>
       </article>
 
       <article class="exp-card">
-        <div class="exp-head"><span class="exp-date">MAY — JUN 2024</span><span class="stamp red">INTERNSHIP</span></div>
+        <div class="exp-head"><span class="exp-date">MAY - JUN 2024</span><span class="stamp red">INTERNSHIP</span></div>
         <h3>Cyber Security Student</h3>
         <p class="exp-org">Arena Web Security · Remote · Internship</p>
-        <p>Completed an intensive introductory programme in web application security — core vulnerability classes, testing methodology and structured reporting.</p>
+        <p>Completed an intensive introductory programme in web application security - core vulnerability classes, testing methodology and structured reporting.</p>
       </article>
 
       <article class="exp-card muted-card">
-        <div class="exp-head"><span class="exp-date">FEB 2023 — OCT 2024</span></div>
+        <div class="exp-head"><span class="exp-date">FEB 2023 - OCT 2024</span></div>
         <h3>Digital Marketing Specialist</h3>
         <p class="exp-org">Hidayah · Chattogram · Remote</p>
         <p>Earlier professional role, before the security focus above.</p>
@@ -280,27 +293,26 @@
   <section id="training" class="sec reveal">
     <p class="seclabel">04 · Training &amp; proof</p>
     <h2>Filed under <em>training.</em></h2>
-    <p class="secsub">Credentials earned and labs actually run — the paperwork behind the work above.</p>
+    <p class="secsub">Credentials earned and labs actually run - the paperwork behind the work above.</p>
 
     <div class="two-col">
       <div class="paper-card">
         <h3>Training &amp; certifications</h3>
         <ul class="plain">
-          <li><strong>SC-200</strong> — Microsoft Certified: Security Operations Analyst Associate <a href="https://lnkd.in/gpMtwRy8" target="_blank" rel="noreferrer">badge ↗</a></li>
-          <li><strong>Blue Team Junior Analyst</strong> — CENTRI pathway · passed 2026-03-31 · ID 792621070</li>
-          <li>Offensive Security training — Arena Web Security</li>
-          <li>Introduction to Offensive Security — CCE Dept., IIUC</li>
+          <li><strong>SC-200</strong> - Microsoft Certified: Security Operations Analyst Associate <a href="https://lnkd.in/gpMtwRy8" target="_blank" rel="noreferrer">badge ↗</a></li>
+          <li><strong>Blue Team Junior Analyst</strong> - CENTRI pathway · passed 2026-03-31 · ID 792621070</li>
+          <li>Offensive Security training - Arena Web Security</li>
+          <li>Introduction to Offensive Security - CCE Dept., IIUC</li>
           <li>CTF &amp; programming certifications (various platforms)</li>
         </ul>
-        <p class="fineprint">SC-200 shown with its official badge-verification link; the CENTRI pathway with its certificate ID and date passed. Everything else listed exactly as trained.</p>
       </div>
       <div class="paper-card">
         <h3>Hands-on labs &amp; competition</h3>
         <ul class="plain">
           <li>OWASP Juice Shop · HackTheBox · TryHackMe · VulnHub · Metasploitable 2</li>
-          <li>HackerOne Bug Hunt 2026 — Finalist</li>
-          <li>TechnoNext Cyber Invasion ’25 — Finalist</li>
-          <li>B.Sc. in CSE — International Islamic University of Chittagong (2025–2029)</li>
+          <li>HackerOne Bug Hunt 2026 - Finalist</li>
+          <li>TechnoNext Cyber Invasion ’25 - Finalist</li>
+          <li>B.Sc. in CSE - International Islamic University of Chittagong (2025–2029)</li>
         </ul>
       </div>
     </div>
@@ -310,7 +322,6 @@
   <footer id="contact" class="foot reveal">
     <div>
       <div class="foot-big">Open a case.</div>
-      <p class="foot-sub">Agrabad, Chattogram · Web/API security, vulnerability research &amp; Python security tooling.</p>
       <div class="profile-row" aria-label="Social profiles">
         <a class="profile-btn" href="https://www.linkedin.com/in/miftaul-amin" target="_blank" rel="noreferrer"><span class="picon linkedin"><i class="fa-brands fa-linkedin-in"></i></span><span class="ptext"><strong>LinkedIn</strong><small>/in/miftaul-amin</small></span><em>↗</em></a>
         <a class="profile-btn" href="https://github.com/miftaulamin" target="_blank" rel="noreferrer"><span class="picon github"><i class="fa-brands fa-github"></i></span><span class="ptext"><strong>GitHub</strong><small>/miftaulamin</small></span><em>↗</em></a>
@@ -318,7 +329,6 @@
         <a class="profile-btn" href="https://discord.com/users/835431537767612416" target="_blank" rel="noreferrer"><span class="picon discord"><i class="fa-brands fa-discord"></i></span><span class="ptext"><strong>Discord</strong><small>blackshark____</small></span><em>↗</em></a>
         <a class="profile-btn" href="mailto:khannirob385@gmail.com"><span class="picon mail"><i class="fa-solid fa-envelope"></i></span><span class="ptext"><strong>Email</strong><small>khannirob385@gmail.com</small></span><em>↗</em></a>
       </div>
-      <p class="foot-mono">REFERENCE: MASHIHOOR RAHMAN, CLEANAWAY (AUSTRALIA) — ON REQUEST</p>
     </div>
     <a class="stamp-btn big" href="mailto:khannirob385@gmail.com">khannirob385@gmail.com ↗</a>
   </footer>
