@@ -451,7 +451,12 @@ h2 em{color:var(--red);font-style:italic}
   .stamp-btn{padding:7px 11px;font-size:12px}
   .theme-btn{width:38px;height:38px}
   html{scroll-padding-top:118px}
-  h1{font-size:clamp(40px,12vw,52px)}
+  .eyebrow{font-size:10px;letter-spacing:.14em;line-height:1.6}
+  .eyebrow-extra{display:none}
+  .topbar nav{gap:16px}
+  .topbar nav a{font-size:12.5px}
+  h1{font-size:clamp(38px,11vw,48px);margin:12px 0 14px}
+  .lede{font-size:16px;line-height:1.55;max-width:none}
   .hero{padding-top:34px}
   .sec{padding:38px 0 4px}
   .pinned-caption{font-size:24px}
@@ -459,9 +464,13 @@ h2 em{color:var(--red);font-style:italic}
   .board-head{flex-direction:column;gap:4px}
   .lab-panel{padding:18px}
 }
+@media (max-width:480px){
+  h1{font-size:clamp(36px,10.5vw,44px)}
+  .hero-cta{flex-direction:column;align-items:stretch;margin:20px 0 24px}
+  .hero-cta .btn{text-align:center}
+}
 @media (prefers-reduced-motion:reduce){
   *,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}
   html{scroll-behavior:auto}
   .reveal{opacity:1;transform:none}
 }
-</style>
